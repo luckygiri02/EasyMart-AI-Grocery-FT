@@ -1,0 +1,408 @@
+/* ==========================================================================
+   EasyMart Categories Page - Blinkit/Zepto Style 2026
+   ========================================================================== */
+
+:root {
+  --primary-green: #10b981;
+  --dark-bg: #1e293b;
+  --light-gray: #f8fafc;
+  --border-color: #e2e8f0;
+  --transition-speed: 0.3s;
+}
+
+.category-page {
+  background: var(--light-gray);
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Header - Standardized for Professional Look */
+.modern-header {
+  background: #ffffff;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--border-color);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05); /* Slightly deeper shadow for standard look */
+}
+
+.header-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  gap: 2rem;
+}
+
+.logo-container {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.logo {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--primary-green);
+  margin: 0;
+  line-height: 1;
+  letter-spacing: -1px;
+}
+
+.logo-subtitle {
+  font-size: 0.6rem;
+  text-transform: uppercase;
+  color: #94a3b8;
+  letter-spacing: 1.5px;
+  margin-top: 2px;
+  font-weight: 700;
+}
+
+/* Standardized Search Bar - Wide & with Icon Button */
+.search-container {
+  flex: 1;
+  max-width: 700px; 
+}
+
+.search-input-wrapper {
+  display: flex;
+  width: 100%;
+  background: #f1f5f9;
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+  overflow: hidden;
+  transition: all var(--transition-speed);
+}
+
+.search-input-wrapper:focus-within {
+  background: #fff;
+  border-color: var(--primary-green);
+  box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.1);
+}
+
+.search-input {
+  flex: 1;
+  padding: 0.85rem 1.25rem;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 0.95rem;
+  color: #1e293b;
+}
+
+.search-button {
+  background: var(--primary-green);
+  color: white;
+  border: none;
+  padding: 0 25px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background var(--transition-speed);
+}
+
+.search-button:hover {
+  background: #059669;
+}
+
+.search-button i {
+  font-size: 1.15rem; /* Search symbol size - increased for visibility */
+  color: #ffffff;
+}
+
+/* Standardized Navigation */
+.nav-container {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-shrink: 0;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #475569;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: color var(--transition-speed);
+  position: relative;
+  padding: 5px 0;
+}
+
+.nav-link:hover {
+  color: var(--primary-green);
+}
+
+.nav-link.active {
+  color: var(--primary-green);
+}
+
+.cart-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--primary-green);
+  color: white !important;
+  padding: 0.6rem 1.25rem;
+  border-radius: 10px;
+  transition: background var(--transition-speed);
+  font-weight: 700;
+}
+
+.cart-link:hover {
+  background: #059669;
+}
+
+/* Category Stack */
+.categories-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px 0;
+}
+
+.category-banner {
+  width: 100%;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  background-color: #111; /* Dark fallback ensures text is visible if image fails */
+}
+
+.banner-img-wrapper {
+  height: 280px; /* Increased height for premium feel */
+  width: 100%;
+  position: relative;
+}
+
+.banner-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.8; /* Darkened image slightly to improve text contrast */
+  transition: transform 0.6s ease;
+}
+
+.category-banner:hover img {
+  transform: scale(1.05);
+}
+
+.banner-overlay {
+  position: absolute;
+  inset: 0;
+  /* Multi-stage gradient for maximum legibility */
+  background: linear-gradient(to top, 
+    rgba(0,0,0,0.95) 0%, 
+    rgba(0,0,0,0.6) 30%, 
+    rgba(0,0,0,0.2) 60%, 
+    transparent 100%);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding: 2.5rem 3rem;
+  color: #ffffff;
+  z-index: 10;
+}
+
+.overlay-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.banner-title {
+  margin: 0;
+  font-size: 2.75rem; /* Large, bold title */
+  font-weight: 900;
+  letter-spacing: -1px;
+  color: #ffffff;
+  text-transform: capitalize;
+  text-shadow: 0 4px 12px rgba(0, 0, 0, 0.9); /* Heavy shadow for visibility */
+}
+
+.banner-count {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #ffffff;
+  opacity: 0.9;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.8);
+}
+
+.toggle-icon {
+  font-size: 1.75rem;
+  color: #ffffff;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.5));
+}
+
+/* Expanded Content */
+.expanded-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  background: #ffffff;
+}
+
+.expanded-content.show {
+  max-height: 20000px;
+  padding-bottom: 4rem;
+  border-bottom: 2px solid var(--border-color);
+}
+
+/* AI Recommendations */
+.ai-rec-section {
+  background: #f0fdf4;
+  padding: 2.5rem;
+  border-bottom: 1px dashed #bbf7d0;
+}
+
+.ai-header {
+  font-weight: 800;
+  color: #15803d;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 1.5px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.horizontal-scroll {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  padding-bottom: 15px;
+  scrollbar-width: none;
+}
+
+.horizontal-scroll::-webkit-scrollbar { display: none; }
+
+/* Product Grid */
+.products-grid-view {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 2rem;
+  padding: 2.5rem 3rem;
+}
+
+.modern-product-card {
+  background: #ffffff;
+  border: 1px solid #f1f5f9;
+  border-radius: 20px; /* More rounded standard look */
+  overflow: hidden;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.modern-product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+  border-color: var(--primary-green);
+}
+
+.modern-product-card.mini {
+  min-width: 170px;
+  max-width: 170px;
+}
+
+.p-img-box {
+  aspect-ratio: 1;
+  padding: 1.5rem;
+  background: #f8fafc;
+}
+
+.p-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.p-info {
+  padding: 1.5rem;
+  flex: 1;
+}
+
+.p-info h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 0.5rem;
+  height: 2.5rem;
+  overflow: hidden;
+  line-height: 1.3;
+  color: var(--dark-bg);
+}
+
+.p-price {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--primary-green);
+}
+
+.add-btn {
+  width: 100%;
+  padding: 0.85rem;
+  border: none;
+  background: var(--primary-green);
+  color: #ffffff;
+  border-radius: 12px;
+  font-weight: 700;
+  margin-top: 1rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.add-btn:hover {
+  background: #059669;
+  transform: scale(1.02);
+}
+
+.ai-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: var(--primary-green);
+  color: #ffffff;
+  font-size: 0.65rem;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-weight: 800;
+  z-index: 5;
+  box-shadow: 0 2px 8px rgba(16, 185, 129, 0.4);
+}
+
+/* Utilities */
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 5px solid #f3f3f3;
+  border-top: 5px solid var(--primary-green);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+
+@media (max-width: 1024px) {
+  .header-container { padding: 0 1.5rem; gap: 1.5rem; }
+  .banner-title { font-size: 2.25rem; }
+  .products-grid-view { padding: 2rem; }
+}
+
+@media (max-width: 768px) {
+  .modern-header { padding: 0.5rem 0; }
+  .header-container { flex-wrap: wrap; }
+  .nav-container { display: none; }
+  .search-container { order: 2; flex: 1; max-width: none; }
+  .banner-img-wrapper { height: 220px; }
+  .banner-overlay { padding: 1.5rem 2rem; }
+  .banner-title { font-size: 1.75rem; }
+  .products-grid-view { grid-template-columns: repeat(2, 1fr); padding: 1rem; gap: 1rem; }
+}

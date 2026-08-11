@@ -1,0 +1,157 @@
+.success-wrapper {
+  background-color: #f4f7fe;
+  min-height: 100vh;
+}
+
+.success-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  max-width: 600px;
+  margin: 50px auto;
+  background: white;
+  border-radius: 30px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* --- Checkmark Animation --- */
+.animation-ctn {
+  margin-bottom: 30px;
+}
+
+.icon-circle {
+  width: 100px;
+  height: 100px;
+  background: #e6fff4;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.checkmark {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: block;
+  stroke-width: 3;
+  stroke: #00d285;
+  stroke-miterlimit: 10;
+  box-shadow: inset 0px 0px 0px #00d285;
+  animation: fill .4s ease-in-out .4s forwards, scale .3s ease-in-out .9s both;
+}
+
+.checkmark-circle {
+  stroke-dasharray: 166;
+  stroke-dashoffset: 166;
+  stroke-width: 3;
+  stroke-miterlimit: 10;
+  stroke: #00d285;
+  fill: none;
+  animation: stroke 0.6s cubic-bezier(0.65, 0, 0.45, 1) forwards;
+}
+
+.checkmark-check {
+  transform-origin: 50% 50%;
+  stroke-dasharray: 48;
+  stroke-dashoffset: 48;
+  animation: stroke 0.3s cubic-bezier(0.65, 0, 0.45, 1) 0.8s forwards;
+}
+
+@keyframes stroke { 100% { stroke-dashoffset: 0; } }
+@keyframes scale { 0%, 100% { transform: none; } 50% { transform: scale3d(1.1, 1.1, 1); } }
+@keyframes fill { 100% { box-shadow: inset 0px 0px 0px 30px transparent; } }
+
+/* --- Typography --- */
+.success-text h1 {
+  color: #2b3674;
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.success-text p {
+  color: #707eae;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.shipping-notice {
+  display: block;
+  margin-top: 15px;
+  font-weight: 600;
+  color: #00d285;
+  font-size: 14px;
+}
+
+/* --- Buttons --- */
+.success-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+  max-width: 300px;
+  margin-top: 40px;
+}
+
+.btn-invoice {
+  background: #f4f7fe;
+  color: #2b3674;
+  border: none;
+  padding: 15px;
+  border-radius: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-invoice:hover {
+  background: #e9edf7;
+  transform: translateY(-2px);
+}
+
+.btn-home {
+  background: linear-gradient(135deg, #00d285 0%, #059669 100%);
+  color: white;
+  border: none;
+  padding: 16px;
+  border-radius: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 10px 20px rgba(0, 210, 133, 0.2);
+  transition: all 0.3s ease;
+}
+
+.btn-home:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 25px rgba(0, 210, 133, 0.3);
+}
+
+/* --- Confetti CSS Animation --- */
+.confetti {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background-color: #00d285;
+  top: -10px;
+  border-radius: 2px;
+  animation: fall 3s infinite ease-out;
+}
+
+@keyframes fall {
+  0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(500px) rotate(720deg); opacity: 0; }
+}
+
+/* Different Colors and Timings for Confetti */
+.piece-1 { left: 10%; background: #00d285; animation-delay: 0.2s; }
+.piece-2 { left: 25%; background: #2563eb; animation-delay: 0.5s; }
+.piece-3 { left: 40%; background: #ffbd33; animation-delay: 0.1s; }
+.piece-4 { left: 55%; background: #ff5f5f; animation-delay: 0.7s; }
+.piece-5 { left: 70%; background: #00d285; animation-delay: 0.4s; }
+.piece-6 { left: 85%; background: #2563eb; animation-delay: 0.9s; }

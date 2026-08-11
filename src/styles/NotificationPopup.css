@@ -1,0 +1,176 @@
+.notification-popup-container {
+
+  position: fixed;
+
+  top: 100px;
+
+  right: 20px;
+
+  width: 360px;
+
+  background: rgba(255,255,255,0.96);
+
+  backdrop-filter: blur(14px);
+
+  border-radius: 24px;
+
+  padding: 22px;
+
+  box-shadow:
+    0 20px 50px rgba(0,0,0,0.18);
+
+  z-index: 999999;
+
+  animation:
+    slideIn 0.35s ease;
+}
+
+
+.popup-header {
+
+  display: flex;
+
+  gap: 14px;
+
+  align-items: center;
+
+  margin-bottom: 18px;
+}
+
+
+.popup-icon {
+
+  width: 58px;
+
+  height: 58px;
+
+  border-radius: 18px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 28px;
+}
+
+
+.success-icon {
+
+  background: #dcfce7;
+}
+
+
+.error-icon {
+
+  background: #fee2e2;
+}
+
+
+.popup-title h3 {
+
+  margin: 0;
+
+  font-size: 20px;
+
+  font-weight: 800;
+
+  color: #0f172a;
+}
+
+
+.popup-title p {
+
+  margin: 4px 0 0;
+
+  color: #64748b;
+}
+
+
+.popup-eta {
+
+  background: #f8fafc;
+
+  padding: 14px;
+
+  border-radius: 16px;
+
+  margin-top: 12px;
+
+  font-weight: 700;
+}
+
+
+.popup-actions {
+
+  display: flex;
+
+  gap: 12px;
+
+  margin-top: 20px;
+}
+
+
+.popup-btn {
+
+  flex: 1;
+
+  border: none;
+
+  padding: 14px;
+
+  border-radius: 14px;
+
+  cursor: pointer;
+
+  font-weight: 700;
+}
+
+
+.accept-btn {
+
+  background: #10b981;
+
+  color: white;
+}
+
+
+.reject-btn {
+
+  background: #ef4444;
+
+  color: white;
+}
+
+
+.close-btn {
+
+  width: 100%;
+
+  margin-top: 15px;
+
+  background: #0f172a;
+
+  color: white;
+}
+
+
+@keyframes slideIn {
+
+  from {
+
+    transform:
+      translateX(120px);
+
+    opacity: 0;
+  }
+
+  to {
+
+    transform:
+      translateX(0);
+
+    opacity: 1;
+  }
+}

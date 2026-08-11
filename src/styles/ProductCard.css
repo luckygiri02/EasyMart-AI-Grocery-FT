@@ -1,0 +1,154 @@
+.modern-product-card {
+  background: white;
+  border-radius: 16px;
+  padding: 14px;
+  border: 1px solid #e5e7eb;
+  position: relative;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.modern-product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.08);
+}
+
+/* Discount ribbon */
+.deal-ribbon {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: #10b981;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 12px 0 12px 0;
+  font-weight: 800;
+  font-size: 12px;
+}
+
+/* Sale timer */
+.sale-timer {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: #111827;
+  color: #ecfdf5;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+.p-img-box {
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.p-img-box img {
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.p-info {
+  padding-top: 10px;
+}
+
+/* Name + Wishlist */
+.p-name-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.p-name {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1f2933;
+}
+
+/* Wishlist */
+.wishlist-btn {
+  background: none;
+  border: none;
+  font-size: 18px;
+  color: #9ca3af;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  padding: 0;
+}
+
+.wishlist-btn:hover {
+  transform: scale(1.15);
+  color: #16a34a;
+}
+
+.wishlist-btn.active {
+  color: #ef4444;
+}
+
+/* Prices */
+.price-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.discounted-price {
+  font-size: 18px;
+  font-weight: 800;
+  color: #16a34a;
+}
+
+.original-price-strike {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+/* Deal name tag */
+.active-deal-name {
+  margin-top: 6px;
+  padding: 4px 10px;
+  background: linear-gradient(135deg,#000,#065f46,#10b981);
+  color: #ecfdf5;
+  font-size: 11px;
+  border-radius: 20px;
+  display: inline-block;
+}
+
+/* Actions */
+.product-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.add-cart-btn {
+  flex: 1;
+  padding: 8px;
+  background: white;
+  color: #10b981;
+  border: 1.5px solid #10b981;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.add-cart-btn:hover {
+  background: #ecfdf5;
+}
+
+.buy-now-btn {
+  flex: 1;
+  padding: 8px;
+  background: linear-gradient(135deg,#10b981,#059669);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.buy-now-btn:hover {
+  background: linear-gradient(135deg,#059669,#047857);
+}

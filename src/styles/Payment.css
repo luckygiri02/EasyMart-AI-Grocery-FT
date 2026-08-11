@@ -1,0 +1,218 @@
+/* =========================
+   PAGE
+========================= */
+.payment-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0fdf4, #ecfeff);
+  padding: 40px 20px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+.payment-container {
+  max-width: 950px;
+  margin: auto;
+}
+
+/* =========================
+   TITLE
+========================= */
+.payment-container h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #111;
+}
+
+/* =========================
+   GRID
+========================= */
+.payment-grid {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+/* =========================
+   CARD BASE
+========================= */
+.order-box,
+.address-box {
+  flex: 1;
+  min-width: 300px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: 0.25s;
+}
+
+/* HOVER EFFECT */
+.order-box:hover,
+.address-box:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.12);
+}
+
+/* =========================
+   ORDER BOX
+========================= */
+.order-box h2 {
+  margin-bottom: 10px;
+}
+
+.order-box p {
+  margin: 6px 0;
+  color: #555;
+}
+
+/* TOTAL */
+.order-box h2:last-child {
+  margin-top: 15px;
+  color: #16a34a;
+  font-size: 28px;
+}
+
+/* =========================
+   ADDRESS BOX
+========================= */
+.address-box h2 {
+  margin-bottom: 10px;
+}
+
+.address-box p {
+  margin: 4px 0;
+  color: #444;
+  font-size: 14px;
+}
+
+/* =========================
+   BUTTON
+========================= */
+.pay-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 12px;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+
+  background: linear-gradient(135deg, #16a34a, #22c55e);
+  color: #fff;
+
+  transition: 0.3s;
+}
+
+/* HOVER */
+.pay-btn:hover {
+  background: linear-gradient(135deg, #15803d, #16a34a);
+  transform: scale(1.02);
+}
+
+/* DISABLED */
+.pay-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+/* =========================
+   SECURE TEXT
+========================= */
+.secure {
+  margin-top: 12px;
+  font-size: 12px;
+  color: #666;
+  text-align: center;
+}
+
+/* =========================
+   LOADING / ERROR
+========================= */
+.payment-loading,
+.payment-error {
+  text-align: center;
+  margin-top: 100px;
+  font-size: 18px;
+  color: #444;
+}
+
+
+.payment-items-container {
+  margin: 20px 0;
+  max-height: 250px;
+  overflow-y: auto;
+  padding-right: 5px;
+}
+
+.payment-product-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.product-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.product-name {
+  font-weight: 600;
+  color: #1e293b;
+  font-size: 15px;
+}
+
+.product-qty {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.product-subtotal {
+  font-weight: 700;
+  color: #334155;
+}
+
+.total-display {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.total-display span:first-child {
+  font-weight: 600;
+  color: #64748b;
+}
+
+.price-tag {
+  font-size: 24px;
+  font-weight: 800;
+  color: #16a34a;
+}
+
+.order-ref {
+  font-size: 12px;
+  color: #94a3b8;
+  margin-bottom: 10px;
+}
+
+.secure-text {
+  text-align: center;
+  font-size: 11px;
+  color: #94a3b8;
+  margin-top: 15px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .payment-grid {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,472 @@
+/* =========================================
+   PAGE
+========================================= */
+
+.orders-page {
+
+  min-height: 100vh;
+
+  background: #f4f7fe;
+
+  padding: 120px 40px 40px;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.orders-header {
+
+  margin-bottom: 30px;
+}
+
+
+.orders-header h1 {
+
+  font-size: 34px;
+
+  font-weight: 800;
+
+  color: #2b3674;
+}
+
+
+/* =========================================
+   FILTER BAR
+========================================= */
+
+.order-filter-bar {
+
+  display: flex;
+
+  gap: 12px;
+
+  margin-bottom: 30px;
+
+  flex-wrap: wrap;
+}
+
+
+.order-filter-bar button {
+
+  border: none;
+
+  background: white;
+
+  color: #2b3674;
+
+  padding: 12px 22px;
+
+  border-radius: 14px;
+
+  cursor: pointer;
+
+  font-weight: 700;
+
+  transition: 0.3s;
+
+  box-shadow:
+    0px 5px 15px rgba(0,0,0,0.05);
+}
+
+
+.order-filter-bar button:hover {
+
+  transform: translateY(-2px);
+}
+
+
+.order-filter-bar .active {
+
+  background: #16a34a;
+
+  color: white;
+}
+
+
+/* =========================================
+   ORDER CARD
+========================================= */
+
+.order-card {
+
+  background: white;
+
+  border-radius: 24px;
+
+  padding: 24px;
+
+  margin-bottom: 22px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+
+  box-shadow:
+    0px 10px 30px rgba(0,0,0,0.06);
+}
+
+
+.order-card:hover {
+
+  transform: translateY(-5px);
+}
+
+
+.order-top {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 20px;
+
+  font-weight: 700;
+
+  color: #2b3674;
+}
+
+
+/* =========================================
+   STATUS
+========================================= */
+
+.status {
+
+  padding: 8px 14px;
+
+  border-radius: 12px;
+
+  font-size: 12px;
+
+  font-weight: 700;
+
+  text-transform: uppercase;
+}
+
+
+.status.pending {
+
+  background: #fef3c7;
+
+  color: #ca8a04;
+}
+
+
+.status.accepted {
+
+  background: #dcfce7;
+
+  color: #15803d;
+}
+
+
+.status.preparing {
+
+  background: #dbeafe;
+
+  color: #2563eb;
+}
+
+
+.status.out_for_delivery {
+
+  background: #ede9fe;
+
+  color: #7c3aed;
+}
+
+
+.status.delivered {
+
+  background: #dcfce7;
+
+  color: #15803d;
+}
+
+
+.status.cancelled {
+
+  background: #fee2e2;
+
+  color: #dc2626;
+}
+
+
+/* =========================================
+   PRODUCTS
+========================================= */
+
+.order-products {
+
+  display: flex;
+
+  gap: 12px;
+
+  margin-bottom: 22px;
+}
+
+
+.order-products img {
+
+  width: 75px;
+
+  height: 75px;
+
+  object-fit: cover;
+
+  border-radius: 18px;
+
+  border: 2px solid #f4f7fe;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.order-footer {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  font-weight: 700;
+
+  color: #2b3674;
+}
+
+
+/* =========================================
+   NO ORDERS
+========================================= */
+
+.no-orders {
+
+  text-align: center;
+
+  margin-top: 80px;
+
+  color: #94a3b8;
+
+  font-size: 20px;
+}
+
+
+/* =========================================
+   QUICK MODAL
+========================================= */
+
+.quick-order-modal {
+
+  position: fixed;
+
+  inset: 0;
+
+  background: rgba(0,0,0,0.45);
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  z-index: 9999;
+
+  animation: fadeIn 0.25s ease;
+}
+
+
+.quick-order-content {
+
+  width: 420px;
+
+  background: white;
+
+  border-radius: 28px;
+
+  padding: 30px;
+
+  animation: popup 0.25s ease;
+}
+
+
+.quick-order-content h2 {
+
+  color: #2b3674;
+
+  margin-bottom: 20px;
+}
+
+
+.quick-status {
+
+  background: #dcfce7;
+
+  color: #15803d;
+
+  padding: 12px;
+
+  border-radius: 14px;
+
+  text-align: center;
+
+  font-weight: 700;
+
+  margin-bottom: 18px;
+}
+
+
+.quick-products {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 12px;
+
+  margin-top: 20px;
+
+  color: #475569;
+
+  font-weight: 600;
+}
+
+
+.quick-actions {
+
+  display: flex;
+
+  gap: 14px;
+
+  margin-top: 28px;
+}
+
+
+.quick-actions button {
+
+  flex: 1;
+
+  border: none;
+
+  padding: 14px;
+
+  border-radius: 14px;
+
+  cursor: pointer;
+
+  font-weight: 700;
+
+  transition: 0.3s;
+
+  background: #16a34a;
+
+  color: white;
+}
+
+
+.quick-actions button:hover {
+
+  transform: translateY(-2px);
+}
+
+
+.close-btn {
+
+  background: #ef4444 !important;
+}
+
+
+/* =========================================
+   ANIMATIONS
+========================================= */
+
+@keyframes popup {
+
+  from {
+
+    transform: scale(0.8);
+
+    opacity: 0;
+  }
+
+  to {
+
+    transform: scale(1);
+
+    opacity: 1;
+  }
+}
+
+
+@keyframes fadeIn {
+
+  from {
+
+    opacity: 0;
+  }
+
+  to {
+
+    opacity: 1;
+  }
+}
+
+
+/* =========================================
+   LOADING
+========================================= */
+
+.loading {
+
+  min-height: 100vh;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  font-size: 24px;
+
+  font-weight: 700;
+
+  color: #2b3674;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+  .orders-page {
+
+    padding: 100px 20px 20px;
+  }
+
+  .order-footer {
+
+    flex-direction: column;
+
+    gap: 10px;
+
+    align-items: flex-start;
+  }
+
+  .quick-order-content {
+
+    width: 92%;
+  }
+
+  .quick-actions {
+
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,138 @@
+.checkout-page {
+  background: #f9fafb;
+  min-height: 100vh;
+}
+
+/* HEADER */
+.checkout-header {
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.checkout-header .logo {
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.checkout-header .logo span {
+  color: #2ecc71;
+}
+
+.checkout-header nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+}
+
+.header-actions button {
+  margin-left: 10px;
+  padding: 6px 12px;
+  border: none;
+  background: #2ecc71;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* LAYOUT */
+.checkout-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 25px;
+  padding: 30px 40px;
+}
+
+/* CARDS */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.card h2, .card h3 {
+  margin-bottom: 15px;
+}
+
+/* ADDRESS */
+.address-options label {
+  margin-right: 15px;
+}
+
+.address-form input,
+select {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+.address-form .row {
+  display: flex;
+  gap: 10px;
+}
+
+/* ITEMS */
+.checkout-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.checkout-item img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.checkout-item .item-info {
+  flex: 1;
+}
+
+.checkout-item .price {
+  font-weight: bold;
+  color: #2ecc71;
+}
+
+/* SUMMARY */
+.summary-card .summary-row,
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.summary-total {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.summary-card button {
+  width: 100%;
+  padding: 12px;
+  background: #2ecc71;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .checkout-container {
+    grid-template-columns: 1fr;
+  }
+}
